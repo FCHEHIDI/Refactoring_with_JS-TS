@@ -1,0 +1,26 @@
+node_modules/
+dist/
+*.log
+*.tsbuildinfo
+.DS_Store
+coverage/
+.vscode/
+.idea/
+
+# Build outputs
+*.js.map
+*.d.ts.map
+
+# Test outputs
+legacy/output.json
+legacy/expected/
+
+# Instructions files (not needed in repo)
+*.instructions.md
+livrable-attendu.md
+
+# OS files
+Thumbs.db
+*.swp
+*.swo
+*~
